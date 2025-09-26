@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nugaDev</title>
+    <link rel="icon" type="image/.png" href="image/fav.jpg">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/white-t.png" alt="logo"></a>
+        </div>
+        <nav> 
+            <ul class="sidebar">
+                <li><a href="./contact.html">CONTACT</a></li>
+                <li><a href="./project.html">PROJECTS</a></li>
+                <li><a href="./skill.html">SKILLS</a></li>
+                <li><a class="active" href="./index.html">ABOUT</a></li>
+                <li onclick=hideSidebar() class="close"><i class="fa-solid fa-xmark"></i></</li>
+            </ul> 
+            <ul>
+                <li class="desk"><a href="./contact.html">CONTACT</a></li>
+                <li class="desk"><a href="./project.html">PROJECTS</a></li>
+                <li class="desk"><a href="./skill.html">SKILLS</a></li>
+                <li class="desk"><a class="active" href="./index.html">ABOUT</a></li>
+                <li onclick=showSidebar() class="menu"><i class="fa-solid fa-bars"></i></li>
+            </ul>
+        </nav>
+        
+        <button class="theme">
+            <i class="fa-solid fa-sun"></i>
+        </button>
+
+        <button class="social">
+            <i class="fa-solid fa-x sc"></i>
+        </button>
+        <div class="options hidden">
+                <a href="https://www.instagram.com/" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://x.com/" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="https://www.linkedin.com/login" target="_blank">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+               </a>
+        </div>
+    </header>
+
+    <aside class="hero">
+        <div class="hero-left">
+            <h1>
+                <span class="wave">👋</span>
+                <span>M</span>
+                <span>e</span>
+                <span>e</span>
+                <span>t</span>
+                <br>
+                <span>I</span>
+                <span>b</span>
+                <span>u</span>
+                <span>k</span>
+                <span>u</span>
+                <span>n</span>
+                <span class="space"></span>
+                <span>A</span>
+                <span>d</span>
+                <span>e</span>
+                <span>n</span>
+                <span>u</span>
+                <span>g</span>
+                <span>a</span>
+            </h1>
+            <p>Lorem quia, asperiores at sequi necessitatibus saepe iste totam. Ea, tempora voluptas rerum aliquam obcaecati incidunt suscipit, non dolor id eveniet delectus perferendis molestias alias tenetur consectetur consequatur est repudiandae expedita nobis minima dicta, 
+                accusantium dolorem asperiores!
+            </p>
+            <button class="resume-btn" target="_blank">
+                View Resumé
+            </button>
+            
+        </div>
+
+        <div class="hero-right step-one">
+            <h2>ND</h2>
+            <div class="block-text">
+                <p>
+                    <span>N</span>
+                    <span>U</span>
+                    <span>G</span>
+                    <span>A</span>
+                    <br>
+                    <span>D</span>
+                    <span>E</span>
+                    <span>V</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="hero-right hidden step-two">
+            <h2>FE</h2>
+            <div class="block-text">
+                <p>
+                    <span>F</span>
+                    <span>R</span>
+                    <span>O</span>
+                    <span>N</span>
+                    <span>T</span>
+                    <br>
+                    <span>E</span>
+                    <span>N</span>
+                    <span>D</span>
+                </p>
+            </div>
+        </div>
+    </aside>
+</body>
+<script src="./app.js"></script>
+</html>
